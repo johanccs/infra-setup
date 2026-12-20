@@ -1,6 +1,6 @@
 registry: docker.io/9032
 
-tag: "0869d8b"
+tag: "be4165c"
 
 api:
   replicas: 2
